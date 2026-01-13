@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Health Record</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+    <h2>Health Information</h2>
+    <form action="/predict" method="post">
+        <input type="number" name="age" placeholder="Age" required>
+        <input type="number" name="sugar" placeholder="Sugar Level" required>
+        <input type="number" name="bp" placeholder="Blood Pressure" required>
+        <input type="number" name="weight" placeholder="Weight (kg)" required>
+        <input type="number" name="height" placeholder="Height (cm)" required>
+        <button type="submit">Predict Health Risk</button>
+    </form>
+</div>
+
+</body>
+</html>

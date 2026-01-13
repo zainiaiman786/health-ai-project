@@ -1,0 +1,10 @@
+age,sugar,bp,weight,height,disease
+25,90,120,60,170,Normal
+35,95,135,70,168,High BP
+45,180,140,75,165,Diabetes
+50,200,160,85,160,Heart Disease
+60,220,170,90,158,Heart Attack
+30,85,118,62,172,Normal
+40,150,145,78,167,High BP
+55,190,155,82,162,Heart Disease
+65,230,180,95,155,Heart Attack
